@@ -1,0 +1,21 @@
+{
+  "name": "custom",
+  "owner": {
+    "name": "custom"
+  },
+  "plugins": [
+    {
+      "name": "astral-local",
+      "source": "./plugins/astral-local",
+      "description": "Astral skills (uv, ruff, ty) + ty language server"
+    },
+    {
+      "name": "shellcheck-hook",
+      "source": "./plugins/shellcheck-hook",
+      "description": "Run shellcheck after editing .sh/.bash files and report issues to Claude"
+    }
+  ],
+  "metadata": {
+    "description": "Personal Claude Code plugins."
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "shellcheck-hook",
+  "version": "1.0.0",
+  "description": "Run shellcheck after editing .sh/.bash files and report issues to Claude"
+}
